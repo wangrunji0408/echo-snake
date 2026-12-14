@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>贪忆蛇 · Echo Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="forest" aria-hidden="true"></canvas>
+  <main>
+    <header>
+      <div class="brand"><span id="logo"></span><div>贪忆蛇<small>ECHO SNAKE</small></div></div>
+      <nav>
+        <button id="map"><i data-icon="map"></i>关卡 <span id="progress"></span></button>
+        <button id="sound" title="音效" aria-label="音效"></button>
+        <button id="help" title="玩法说明" aria-label="玩法说明"><i data-icon="help"></i></button>
+      </nav>
+    </header>
+    <div class="layout">
+      <section class="field">
+        <canvas id="board" aria-label="贪忆蛇棋盘，方向键或滑动移动"></canvas>
+        <div id="toast" role="status"></div>
+      </section>
+      <aside>
+        <div class="chapter"><span id="chapter"></span><span class="steps"><i data-icon="steps"></i><b id="steps"></b> 步</span></div>
+        <h1><span id="num"></span><span id="name"></span></h1>
+        <p id="task"></p>
+        <section class="info">
+          <div class="label"><i data-icon="key"></i>石门图案<span id="flowers"></span></div>
+          <div id="target" class="slots"></div>
+        </section>
+        <section class="info">
+          <div class="label"><i data-icon="memory"></i>我的记忆<span id="count"></span></div>
+          <div id="memory" class="slots"></div>
+        </section>
+        <div class="actions">
+          <button id="undo" title="撤销 Z"><i data-icon="undo"></i>撤销</button>
+          <button id="reset" title="重来 R"><i data-icon="reset"></i>重来</button>
+          <button id="hint" title="提示 H"><i data-icon="hint"></i>提示</button>
+        </div>
+      </aside>
+    </div>
+    <footer><span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> 移动</span><span><kbd>Z</kbd> 撤销</span><span><kbd>R</kbd> 重来</span><span><kbd>H</kbd> 提示</span></footer>
+    <div id="pad" aria-label="移动"></div>
+  </main>
+  <dialog><button id="close" aria-label="关闭"><i data-icon="close"></i></button><div id="content"></div></dialog>
+  <script src="engine.js"></script>
+  <script src="levels.js"></script>
+  <script src="forest.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
